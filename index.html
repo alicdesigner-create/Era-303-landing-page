@@ -199,7 +199,7 @@
     }
 
     /* CONNECT */
-    .connect { padding: 1.4rem 1.5rem .4rem; }
+    .connect { padding: .4rem 1.5rem .2rem; }
     .connect-title {
       display: flex;
       align-items: center;
@@ -275,17 +275,16 @@
 
     /* FOOTER */
     .footer {
-      background: var(--navy);
       text-align: center;
-      padding: 1.1rem 1.25rem;
-      font-size: .62rem;
+      padding: 1rem 1.25rem 1.4rem;
+      font-size: .54rem;
       font-weight: 500;
-      letter-spacing: .14em;
+      letter-spacing: .12em;
       text-transform: uppercase;
-      color: rgba(255,255,255,.75);
+      color: var(--teal-dk);
       line-height: 1.6;
     }
-    .footer a { color: var(--coral); font-weight: 700; text-decoration: none; }
+    .footer a { color: var(--teal-dk); font-weight: 700; text-decoration: none; }
     .footer a:hover { text-decoration: underline; }
 
     @media (max-width: 380px) {
@@ -359,16 +358,6 @@
     </a>
   </div>
 
-  <!-- CONNECT -->
-  <div class="connect">
-    <div class="connect-title"><span>CONNECT WITH US</span></div>
-    <div class="socials">
-      <a href="https://www.facebook.com/Era303Services" target="_blank" rel="noopener" aria-label="ERA 303 on Facebook">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="white"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg>
-      </a>
-    </div>
-  </div>
-
   <!-- SAVE & SHARE -->
   <div class="btn-area">
     <a class="save-btn" href="#" onclick="saveContact(event)">
@@ -379,6 +368,16 @@
   </div>
 
   <div class="copy-toast" id="toast">Link copied!</div>
+
+  <!-- CONNECT -->
+  <div class="connect">
+    <div class="connect-title"><span>CONNECT WITH US</span></div>
+    <div class="socials">
+      <a href="https://www.facebook.com/Era303Services" target="_blank" rel="noopener" aria-label="ERA 303 on Facebook">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="white"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg>
+      </a>
+    </div>
+  </div>
 
   <!-- FOOTER -->
   <div class="footer">
